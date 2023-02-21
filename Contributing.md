@@ -9,23 +9,28 @@ Adding a color scheme to Chime is simple, and consists of 4 steps.
      1. Base colors
      2. Accent color **(optional)**
      3. Hex and rgb colors **(optional)**
-2. Defining how the Theme will Handle the following Classes (toggled with style settings)
-     1. Colorful Headings (`.colorful-headings`)
+2. Defining how the Theme will Handle the following Classes - **This step is entirely optional. It's up to you whether to change the default values or not.**
+     1. Colorful Headings (`.colorful-headings`) 
      2. Alternate Colorful Headings (`.colorful-headings-alt`)
-     3. Colorful Bold and Italic Text **(optional)**
-           1. `.theme-name.colorful-bold-and-italic`
+     3. Colorful Bold and Italic Text 
+           1. `.theme-name.colored-bold-and-italic`
 3. Typography
      1. Choose the font that your color scheme will use.
+     2. Importing from google fonts is recommended.
 4. Pull Request
      1. Make a pull request in **Chime's Pull requests** so that I can merge your changes into the theme.
 
 ## Color Scheme Template
-Use this template when creating your theme. 
+Use this template when creating your color scheme. 
+
 ```css
+
+/* --------- (theme name in lowercase letters) --------- */
 
 /* make sure to replace `.theme-name` with the class you will use to refer to your theme. 
 It is recomended that this class start with `.theme`, like `.theme-notion` or `.theme-solarized`. */
 
+/* ------ light mode ------ */
 .theme-name.theme-light {
 
 /* Base Colors */
@@ -44,15 +49,106 @@ It is recomended that this class start with `.theme`, like `.theme-notion` or `.
   --color-base-100: #222222;
 
 /* Accent Color - OPTIONAL */
-/* If your theme will accept user input for the accent color, DELETE THE CODE BELOW */
---accent-h: ;
---accent-s: ;
---accent-l: ;
+  --accent-h: 254;
+  --accent-s: 80%;
+  --accent-l: 68%;
 
-
-
-
-
-
+/* Hex and RGB Colors - OPTIONAL */
+--color-red-rgb: 233, 49, 71;
+  --color-red: #E93147;
+  --color-green-rgb: 8, 185, 78;
+  --color-green: #08B94E;
+  --color-orange-rgb: 236, 117, 0;
+  --color-orange: #ec7500;
+  --color-yellow-rgb: 224, 172, 0;
+  --color-yellow: #e0ac00;
+  --color-cyan-rgb: 0, 191, 188;
+  --color-cyan: #00bfbc;
+  --color-blue-rgb: 8, 109, 221;
+  --color-blue: #086DDD;
+  --color-purple-rgb: 120, 82, 238;
+  --color-purple: #7852EE;
+  --color-pink-rgb: 213, 57, 132;
+  --color-pink: #D53984;
 }
+
+/* ------ dark mode ------ */
+
+.theme-name.theme-dark {
+
+/* Base Colors */
+/* replace these with the main colors of your theme */
+  --color-base-00: #1e1e1e;
+  --color-base-10: #242424;
+  --color-base-20: #262626;
+  --color-base-25: #2a2a2a;
+  --color-base-30: #363636;
+  --color-base-35: #3F3F3F;
+  --color-base-40: #555;
+  --color-base-50: #666;
+  --color-base-60: #999;
+  --color-base-70: #bababa;
+  --color-base-100: #dadada;
+
+/* Accent Color - OPTIONAL */
+  --accent-h: 254;
+  --accent-s: 80%;
+  --accent-l: 68%;
+
+/* Hex and RGB Colors - OPTIONAL */
+/* NOTE - if you want these colors in light mode to be the same as in dark mode,
+simply delete the code below and move the corresponding color mappings under `.theme-name.theme-light` to just a separate section `.theme-name`. */
+  --color-red-rgb: 233, 49, 71;
+  --color-red: #E93147;
+  --color-green-rgb: 8, 185, 78;
+  --color-green: #08B94E;
+  --color-orange-rgb: 236, 117, 0;
+  --color-orange: #ec7500;
+  --color-yellow-rgb: 224, 172, 0;
+  --color-yellow: #e0ac00;
+  --color-cyan-rgb: 0, 191, 188;
+  --color-cyan: #00bfbc;
+  --color-blue-rgb: 8, 109, 221;
+  --color-blue: #086DDD;
+  --color-purple-rgb: 120, 82, 238;
+  --color-purple: #7852EE;
+  --color-pink-rgb: 213, 57, 132;
+  --color-pink: #D53984;
+}
+
+/* ------ classes - OPTIONAL ------ */
+
+/* ---- colorful headings ---- */
+
+/* -- normal -- */
+.theme-name.colorful-headings {
+    --h1-color: var(--color-red);
+    --h2-color: var(--color-orange);
+    --h3-color: var(--color-yellow);
+    --h4-color: var(--color-cyan);
+    --h5-color: var(--color-blue);
+    --h6-color: var(--color-purple);
+}
+
+/* -- alternate -- */
+.theme-name.colorful-headings-alt {
+    --h1-color: var(--color-red);
+    --h2-color: var(--color-orange);
+    --h3-color: var(--color-yellow);
+    --h4-color: var(--color-cyan);
+    --h5-color: var(--color-blue);
+    --h6-color: var(--color-purple);
+}
+
+/* ---- colorful bold and italic ---- */
+.theme-name.colored-bold-and-italic {
+    --bold-color: var(--color-red);
+    --italic-color: var(--color-blue);
+}
+
+/* ------ typography - OPTIONAL ------ */
+.theme-name {
+--font-default: 'Inter', sans-serif;
+}
+
 ``` 
