@@ -1,1 +1,1 @@
-Welcome to the Chime Wiki! 
+Welcome to the Chime Wiki! Keep reading to learn more about Chime's css classes and read guides on adding your own custom css options.
