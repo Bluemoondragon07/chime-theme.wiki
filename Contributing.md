@@ -1,10 +1,37 @@
+> # THIS PAGE IS A WORK-IN-PROGRESS 
+
 Want to have your own style settings or color scheme implemented into Chime? Read the guides below to find out how to easily contribute to the theme.
 
 # Adding a Color Scheme
 
 Adding a color scheme to Chime is simple, and consists of 4 steps.
 
-## 3 Steps of Color Scheme Creation
+## The 4 Steps
+1. Make a copy of the `theme.css` file in **🔔 Chime**'s folder and move it to `.obsidian/themes/`. This is the file that you will modify.
+2. Make Changes to the File.
+     1. Add the class you will use to refer to your theme into the Style Settings section.
+     2. Copy the **Color Scheme Template** below and paste it below the last theme in the file. Make changes to the template portion, aiming to keep the code as clean as possible. Delete the instruction comments after you finish making changes in each section.
+3. Test your Color Scheme
+4. Make the Pull Request in the Chime repository.
+
+These steps will be explained in more detail below.
+
+## Step 1: Copy the `theme.css` File
+First, make sure that 🔔 Chime is installed from the community themes and updated to the latest version.
+Next, open up your system's File Explorer. Navigate to your vault and go to `.obsidian/themes/🔔 Chime/`. In this folder, copy the `theme.css` file.
+Go back one folder and paste the file in `.obsidian/themes/`. Rename the file to `New Chime.css` so that you don't confuse it with the original theme.
+
+## Step 2: Creating your Color Scheme
+
+### Enable `New Chime` File
+Before we begin changing the css, we must enable the theme file we just created. Go to `settings > appearance` and change the theme to `New Chime (legacy)` (the `legacy` part appears because it is a plain css file by itself). Now we can begin coding.
+
+### Create the Style Settings Option
+We need to be able to see the color scheme in action while we're creating it. 
+
+### 3 Parts of a Color Scheme
+There are 3 parts that make up each color scheme in Chime. Most of the components that make up these parts are optional.
+
 1. Defining the Main Colors for Light and Dark mode.
      1. Base colors
      2. Accent color **(optional)**
@@ -16,8 +43,7 @@ Adding a color scheme to Chime is simple, and consists of 4 steps.
            1. `.theme-name.colored-bold-and-italic`
 3. Typography
      1. Choose the font that your color scheme will use.
-4. Pull Request
-     1. Make a pull request in **Chime's Pull requests** so that I can merge your changes into the theme.
+
 
 ## Color Scheme Template
 Use this template when creating your color scheme. 
