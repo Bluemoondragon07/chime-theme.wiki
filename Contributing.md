@@ -1,1 +1,4 @@
-# Find out how you can contribute to the Development of Chime
+Want to have your own style settings or color scheme implemented into Chime? Read the guides below to find out how to easily contribute to the theme.
+
+# Adding a Color Scheme
+
