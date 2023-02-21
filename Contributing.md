@@ -29,7 +29,9 @@ Before we begin changing the css, we must enable the theme file we just created.
 ### Create the Style Settings Option
 We need to be able to see the color scheme in action while we're creating it. 
 
-### 3 Parts of a Color Scheme
+### Styling
+
+#### 3 Parts of a Color Scheme
 There are 3 parts that make up each color scheme in Chime. Most of the components that make up these parts are optional.
 
 1. Defining the Main Colors for Light and Dark mode.
@@ -45,7 +47,7 @@ There are 3 parts that make up each color scheme in Chime. Most of the component
      1. Choose the font that your color scheme will use.
 
 
-## Color Scheme Template
+#### Color Scheme Template
 Use this template when creating your color scheme. 
 
 ```css
@@ -189,3 +191,7 @@ one from Google Fonts and add it to the very top of the file with the other font
 }
 
 ``` 
+
+## Step 3: Testing
+
+## Step 4: Make the Pull Request
