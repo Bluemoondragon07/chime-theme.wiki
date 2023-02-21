@@ -16,7 +16,6 @@ Adding a color scheme to Chime is simple, and consists of 4 steps.
            1. `.theme-name.colored-bold-and-italic`
 3. Typography
      1. Choose the font that your color scheme will use.
-     2. Importing from google fonts is recommended.
 4. Pull Request
      1. Make a pull request in **Chime's Pull requests** so that I can merge your changes into the theme.
 
@@ -26,6 +25,7 @@ Use this template when creating your color scheme.
 ```css
 
 /* --------- (theme name in lowercase letters) --------- */
+/* ---- BY: author ----- */
 
 /* make sure to replace `.theme-name` with the class you will use to refer to your theme. 
 It is recomended that this class start with `.theme`, like `.theme-notion` or `.theme-solarized`. */
@@ -147,8 +147,19 @@ simply delete the code below and move the corresponding color mappings under `.t
 }
 
 /* ------ typography - OPTIONAL ------ */
+/* any of the fonts already included in Chime will work here. You can check which fonts are pre-included by enabling **Chime** in Obsidian, 
+opening up Style Settings, navigating to **Text**, and browsing through the custom fonts. If you want to use a different font, you can import
+one from Google Fonts and add it to the very top of the file with the other fonts. Try to use the pre-included fonts when you can to save loading times. */
+
 .theme-name {
 --font-default: 'Inter', sans-serif;
+/* optionally, you may change the heading fonts as well */
+--h1-font: inherit;
+--h2-font: inherit;
+--h3-font: inherit;
+--h4-font: inherit;
+--h5-font: inherit;
+--h6-font: inherit;
 }
 
 ``` 
