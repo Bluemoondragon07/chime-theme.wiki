@@ -7,14 +7,14 @@ Want to have your own style settings or color scheme implemented into Chime? Rea
 Adding a color scheme to Chime is simple, and consists of 4 steps.
 
 ## The 4 Steps
-1. Make a copy of the `theme.css` file in **🔔 Chime**'s folder and move it to `.obsidian/themes/`. This is the file that you will modify.
+1. Make a copy of the `theme.css` file.
 2. Make Changes to the File.
-     1. Add the class you will use to refer to your theme into the Style Settings section.
-     2. Copy the **Color Scheme Template** below and paste it below the last theme in the file. Make changes to the template portion, aiming to keep the code as clean as possible. Delete the instruction comments after you finish making changes in each section.
-3. Test your Color Scheme
+     1. Add the Style Settings option for your theme.
+     2. Make your color scheme using the template below.
+3. Test out your Color Scheme and make final modifications
 4. Make the Pull Request in the Chime repository.
 
-These steps will be explained in more detail below.
+
 
 ## Step 1: Copy the `theme.css` File
 First, make sure that 🔔 Chime is installed from the community themes and updated to the latest version.
@@ -34,17 +34,18 @@ We need to be able to see the color scheme in action while we're creating it.
 #### 3 Parts of a Color Scheme
 There are 3 parts that make up each color scheme in Chime. Most of the components that make up these parts are optional.
 
-1. Defining the Main Colors for Light and Dark mode.
+1. Main Colors
      1. Base colors
+          1. light mode
+          2. dark mode
      2. Accent color **(optional)**
      3. Hex and rgb colors **(optional)**
-2. Defining how the Theme will Handle the following Classes - **This step is entirely optional. It's up to you whether to change the default values or not.**
-     1. Colorful Headings (`.colorful-headings`) 
-     2. Alternate Colorful Headings (`.colorful-headings-alt`)
-     3. Colorful Bold and Italic Text 
-           1. `.theme-name.colored-bold-and-italic`
+2. Special Classes - **This step is eoptional. Changing the default values is up to you.**
+     1. Colorful Headings
+     2. Alternate Colorful Headings 
+     3. Colored Bold and Italic Text 
 3. Typography
-     1. Choose the font that your color scheme will use.
+
 
 
 #### Color Scheme Template
