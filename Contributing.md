@@ -4,32 +4,78 @@ Want to have your own style settings or color scheme implemented into Chime? Rea
 
 # Adding a Color Scheme
 
-Adding a color scheme to Chime is simple, and consists of 4 steps.
 
-## The 4 Steps
-1. Make a copy of the `theme.css` file.
-2. Make Changes to the File.
-     1. Add the Style Settings option for your theme.
-     2. Make your color scheme using the template below.
-3. Test out your Color Scheme and make final modifications
+Adding a color scheme to Chime is simple, and consists of the 4 steps below:
+
+1. Copy the `theme.css` file.
+2. Make appropriate additions to the File.
+3. Test your Color Scheme and make final modifications.
 4. Make the Pull Request in the Chime repository.
 
+## Recommendations
+It is recommended that you use a code editor such as Visual Studio Code, especially if you are new to CSS. This will help you avoid syntax errors and program much faster. However, it is not required.
 
+<br>
 
 ## Step 1: Copy the `theme.css` File
-First, make sure that 🔔 Chime is installed from the community themes and updated to the latest version.
-Next, open up your system's File Explorer. Navigate to your vault and go to `.obsidian/themes/🔔 Chime/`. In this folder, copy the `theme.css` file.
+
+Make sure that Chime is installed from the community themes and updated to the latest version.
+
+Next, open your system's File Explorer.
+
+ Navigate to your vault and go to `.obsidian/themes/🔔 Chime/`. 
+
+In this folder, copy the `theme.css` file.
+
+
 Go back one folder and paste the file in `.obsidian/themes/`. Rename the file to `New Chime.css` so that you don't confuse it with the original theme.
 
-## Step 2: Creating your Color Scheme
+<br>
+
+## Step 2: Creating your Color Scheme - Making Additions to the File
+
+<br>
 
 ### Enable `New Chime` File
-Before we begin changing the css, we must enable the theme file we just created. Go to `settings > appearance` and change the theme to `New Chime (legacy)` (the `legacy` part appears because it is a plain css file by itself). Now we can begin coding.
+
+Before we begin changing the css, we must enable the theme file we just created. 
+
+Go to `settings > appearance` and change the theme to `New Chime (legacy)` (the `legacy` part appears because it is a plain css file by itself). Now we can begin coding.
+
+<br>
 
 ### Create the Style Settings Option
-We need to be able to see the color scheme in action while we're creating it. 
+
+We need to be able to see the color scheme in action while we're creating it. So, we need to create an option for the color scheme in Style Settings.
+
+In your copy of Chime's `theme.css` file, scroll down to the style settings comments at the bottom. You will notice that the setting for the color schemes is the very first style settings option. 
+
+You will put your color scheme under this `theme-settings`. After the last `theme-settings` option, add your theme with this format:
+
+```css
+-
+    label: (your theme name)
+    value: (the class your theme will use)
+```
+
+The value should be the class your color scheme will use (excluding the `.`). I recommend you start this class with the word `theme`. For example, your theme's class can be `theme-frost`, `theme-desert`, or `theme-everforest`.
+
+When you create your color scheme later on, you will use this class in instances such as this:
+
+```css
+.theme-frost.theme-light {
+--color-base-00: white;
+}
+```
+
+
+<br> 
 
 ### Styling
+
+Now, you will begin adding the styles for your color scheme. **Before you begin this step, use Style Settings to switch to your color scheme.**
+
+<br>
 
 #### 3 Parts of a Color Scheme
 There are 3 parts that make up each color scheme in Chime. Most of the components that make up these parts are optional.
